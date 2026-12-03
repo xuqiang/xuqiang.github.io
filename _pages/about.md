@@ -45,7 +45,9 @@ Please feel free to reach out if you share similar research interests or wish to
 # 📝 Selected Working Papers
 - Information or Emotion? How Firm-Generated User Content Shapes Sales in Livestream Shopping. (With [Junhong CHU](https://www.chujunhong.com/)) Presented at the [2025 Asia-Pacific Forum for Young Marketing Scholars](https://mp.weixin.qq.com/s/_FkfAvSZoGTyOvBuVmjW5A).
 
-- **Qiang Xu (sole-authored)**. 2026. Strategic Sold-Out Disclosure in Livestream Shopping. 
+- **Qiang Xu (sole-authored)**. 2026. Strategic Sold-Out Disclosure in Livestream Shopping.
+
+- **Qiang Xu (sole-authored)**. 2026. Content Design in Shoppable Short-Form Videos: Evidence from TikTok.
 
 - **Qiang Xu (sole-authored)**. 2026. "Facilitate or Backfire? Streamer Happiness and Product Sales Performance in Livestream Shopping," under review.
 
