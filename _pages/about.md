@@ -47,9 +47,9 @@ Please feel free to reach out if you share similar research interests or wish to
 
 - **Qiang Xu (sole-authored)**. 2026. Strategic Sold-Out Disclosure in Livestream Shopping.
 
-- **Qiang Xu (sole-authored)**. 2026. Content Design in Shoppable Short-Form Videos: Evidence from TikTok.
-
 - **Qiang Xu (sole-authored)**. 2026. Facilitate or Backfire? Streamer Happiness and Product Sales Performance in Livestream Shopping.
+
+- **Qiang Xu (sole-authored)**. 2026. "Content Design in Shoppable Short-Form Videos: Evidence from TikTok," under review.
 
 - **Qiang Xu (sole-authored)**. 2026. "When Political Remarks Cross Borders: Geopolitical Tensions and Japanese-Brand Sales on TikTok," under review.
 
